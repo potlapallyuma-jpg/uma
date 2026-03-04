@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Deccan Dream Properties</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* {margin:0; padding:0; box-sizing:border-box;}
+
+body {font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height:1.6; color:#333;}
+
+header {background:#fff; padding:15px 0; box-shadow:0 2px 5px rgba(0,0,0,0.1); position:sticky; top:0; z-index:100;}
+.header-content {max-width:1200px; margin:0 auto; padding:0 20px; display:flex; justify-content:space-between; align-items:center;}
+header h1 {color:#003366; font-size:24px;}
+header p {color:#666; font-size:12px;}
+
+nav {background:#003366; padding:0;}
+nav ul {max-width:1200px; margin:0 auto; padding:0 20px; display:flex; list-style:none;}
+nav a {color:white; padding:15px 20px; text-decoration:none; font-weight:500; display:block; transition:background 0.3s;}
+nav a:hover {background:#0055aa;}
+
+.hero {background:linear-gradient(135deg, #003366 0%, #0055aa 100%), url('https://source.unsplash.com/1600x900/?land,plot'); background-size:cover, cover; color:white; padding:120px 20px; text-align:center; margin-bottom:60px;}
+.hero-content {max-width:800px; margin:0 auto;}
+.hero h1 {font-size:48px; margin-bottom:15px; font-weight:700;}
+.hero p {font-size:18px; margin-bottom:30px; opacity:0.95;}
+
+.btn {background:#007bff; padding:12px 35px; color:white; text-decoration:none; font-weight:bold; border-radius:5px; display:inline-block; transition:background 0.3s; cursor:pointer; border:none;}
+.btn:hover {background:#0056d6;}
+
+.section {max-width:1200px; margin:0 auto; padding:60px 20px;}
+
+.section h2 {font-size:36px; margin-bottom:40px; text-align:center; color:#003366;}
+
+.projects {display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:30px;}
+
+.project-box {background:white; border-radius:10px; overflow:hidden; box-shadow:0 4px 15px rgba(0,0,0,0.1); transition:transform 0.3s, box-shadow 0.3s;}
+.project-box:hover {transform:translateY(-5px); box-shadow:0 8px 25px rgba(0,0,0,0.15);}
+.project-box-content {padding:25px;}
+.project-box h3 {color:#003366; font-size:22px; margin-bottom:10px;}
+.project-box p {color:#666; margin-bottom:8px;}
+
+.features {display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:25px;}
+.feature-card {background:white; padding:30px; border-radius:10px; box-shadow:0 4px 15px rgba(0,0,0,0.1); text-align:center;}
+.feature-card h3 {color:#003366; margin-bottom:10px;}
+.feature-card p {color:#666;}
+
+.why-choose {background:#f0f8f5; padding:60px 20px;}
+.why-choose .section {background:none; padding:0;}
+
+.contact-section {background:#0b3d2e; color:white; padding:60px 20px; text-align:center;}
+.contact-section h2 {color:white; margin-bottom:30px;}
+.contact-info {max-width:1200px; margin:0 auto;}
+.contact-info p {margin:15px 0; font-size:18px;}
+.contact-info a {color:#f4c430;}
+
+footer {background:#053d2b; color:white; text-align:center; padding:30px 20px; margin-top:60px;}
+
+.testimonials {display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:25px; margin-top:40px;}
+.testimonial {background:white; padding:25px; border-radius:10px; box-shadow:0 4px 15px rgba(0,0,0,0.1);}
+.testimonial p {color:#666; font-style:italic; margin-bottom:15px;}
+.testimonial-author {color:#0b3d2e; font-weight:bold;}
+
+@media (max-width:768px) {
+  .hero h1 {font-size:32px;}
+  nav ul {flex-direction:column;}
+  nav a {padding:10px 15px;}
+  .section {padding:40px 15px;}
+}
+  /* Modal styles */
+  .modal-overlay {position:fixed; inset:0; background:rgba(0,0,0,0.5); display:none; align-items:center; justify-content:center; z-index:2000;}
+  .modal {background:white; width:90%; max-width:800px; border-radius:10px; overflow:hidden; box-shadow:0 10px 40px rgba(0,0,0,0.3);}
+  .modal-header {padding:18px 24px; background:linear-gradient(90deg,#0b3d2e,#1e8449); color:white; display:flex; justify-content:space-between; align-items:center;}
+  .modal-body {padding:24px; color:#333;}
+  .modal-close {background:transparent; border:none; color:white; font-size:20px; cursor:pointer;}
+  .modal-actions {padding:16px 24px; text-align:right;}
+  .modal.show {animation:pop .15s ease-out;}
+  @keyframes pop {from{transform:scale(.98);opacity:0}to{transform:scale(1);opacity:1}}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="header-content">
+<div style="display:flex; align-items:center;">
+<img src="https://via.placeholder.com/50" alt="Logo" style="margin-right:15px;">
+<div>
+<h1>Deccan Dream Properties</h1>
+<p>Premium Land Investments in Hyderabad</p>
+<p style="font-size:14px; color:#145a32; font-weight:500;">HMDA &amp; DTCP Approved Projects</p>
+</div>
+</div>
+</div>
+</header>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#why">Why Us</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<div class="hero" id="home">
+<div class="hero-content">
+<h1>Premium Open Plots in Hyderabad</h1>
+<p>HMDA, DTCP &amp; RERA Approved | High Growth Locations</p>
+<br>
+<a href="#contact" class="btn">Enquire Now</a>
+</div>
+</div>
+
+<div class="section">
+<h2>About Us</h2>
+<p style="text-align:center; max-width:800px; margin:0 auto; font-size:16px; color:#666; line-height:1.8;">
+Deccan Dream Properties offers premium open plots in fast-growing areas of Hyderabad. 
+We focus on clear titles, prime locations, and secure investments for your future. 
+With transparent pricing and excellent customer service, we make your land investment dreams a reality.
+</p>
+</div>
+
+<div class="section" id="projects">
+<h2>Ongoing Projects</h2>
+<div class="projects">
+
+  <div class="project-box">
+  <img src="https://source.unsplash.com/400x200/?land,plot" alt="Janani Green City" style="width:100%;height:auto;display:block;">
+  <div style="background:linear-gradient(135deg, #003366 0%, #0055aa 100%); height:150px;"></div>
+  <div class="project-box-content">
+  <h3>Janani Green City</h3>
+  <p><strong>Location:</strong> Nadergul, Hyderabad</p>
+  <p><strong>Size:</strong> 150 - 500 Sq.Yd</p>
+  <p><strong>Price:</strong> ₹29,000 per Sq.Yd</p>
+  <p style="color:#0b3d2e; margin-top:15px;"><strong>DTCP Approved</strong></p>
+  <a href="#" class="btn project-btn" style="margin-top:15px;">View Details</a>
+  </div>
+  </div>
+
+<div class="project-box">
+  <img src="https://source.unsplash.com/400x200/?development,land" alt="Terra Green Hills" style="width:100%;height:auto;display:block;">
+<div style="background:linear-gradient(135deg, #004488 0%, #0099cc 100%); height:150px;"></div>
+<div class="project-box-content">
+<h3>Terra Green Hills</h3>
+<p><strong>Location:</strong> Vijayawada Highway</p>
+  <p><strong>Size:</strong> 250 - 400 Sq.Yd</p>
+<p><strong>Price:</strong> ₹18,000 per Sq.Yd</p>
+<p style="color:#0b3d2e; margin-top:15px;"><strong>RERA Registered</strong></p>
+  <a href="#" class="btn project-btn" style="margin-top:15px;">View Details</a>
+</div>
+</div>
+
+<!-- Project Details Modal -->
+<div class="modal-overlay" id="projectModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-header">
+      <h3 id="modalTitle">Project Title</h3>
+      <button class="modal-close" id="modalClose">×</button>
+    </div>
+    <div class="modal-body" id="modalBody">
+      <p>Project details will appear here.</p>
+    </div>
+    <div class="modal-actions">
+      <a href="#contact" class="btn" id="modalEnquire">Enquire Now</a>
+    </div>
+  </div>
+</div>
+
+<div class="project-box">
+  <img src="https://source.unsplash.com/400x200/?villa,land" alt="Nexus Elite Platina" style="width:100%;height:auto;display:block;">
+<div style="background:linear-gradient(135deg, #0055aa 0%, #33ccff 100%); height:150px;"></div>
+<div class="project-box-content">
+<h3>Nexus Elite Platina</h3>
+<p><strong>Location:</strong> Raigiri</p>
+<p><strong>Size:</strong> 120 - 600 Sq.Yd</p>
+<p><strong>Price:</strong> ₹19,000 per Sq.Yd</p>
+<p style="color:#0b3d2e; margin-top:15px;"><strong>Premium Development</strong></p>
+<a href="#" class="btn project-btn" style="margin-top:15px;">View Details</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="why-choose" id="why">
+<div class="section">
+<h2>Why Choose Deccan Dream Properties?</h2>
+<div class="features">
+<div class="feature-card">
+<h3>✔ Clear Title Properties</h3>
+<p>100% verified and clear titles with all legal documentation</p>
+</div>
+<div class="feature-card">
+<h3>✔ Prime Locations</h3>
+<p>Strategically located in high-growth areas of Hyderabad</p>
+</div>
+<div class="feature-card">
+<h3>✔ Transparent Pricing</h3>
+<p>No hidden charges, straightforward pricing structure</p>
+</div>
+<div class="feature-card">
+<h3>✔ Expert Support</h3>
+<p>Professional team to guide you through the entire process</p>
+</div>
+<div class="feature-card">
+<h3>✔ Legal Assistance</h3>
+<p>Complete documentation support and legal guidance</p>
+</div>
+<div class="feature-card">
+<h3>✔ Investment Returns</h3>
+<p>High appreciation potential in emerging localities</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h2>Client Testimonials</h2>
+<div class="testimonials">
+<div class="testimonial">
+<p>"Excellent service and transparency. Deccan Dream Properties made the entire process smooth and hassle-free. Highly recommended!"</p>
+<p class="testimonial-author">- Rajesh Kumar, Bangalore</p>
+</div>
+<div class="testimonial">
+<p>"Best investment I made. The location has appreciated significantly in just one year. Great team!"</p>
+<p class="testimonial-author">- Priya Singh, Mumbai</p>
+</div>
+<div class="testimonial">
+<p>"Professional, trustworthy, and genuine. They really care about their customers' interests."</p>
+<p class="testimonial-author">- Amit Patel, Pune</p>
+</div>
+</div>
+</div>
+
+<div class="contact-section" id="contact">
+<div class="contact-info">
+<h2>Get in Touch</h2>
+<p>📞 Call: <a href="tel:+918143247075">+91 8143247075</a></p>
+<p>📧 Email: info@declandreamproperties.com</p>
+<p>📍 Hyderabad, Telangana</p>
+<br>
+<a href="https://wa.me/918143247075" class="btn">WhatsApp Us</a>
+</div>
+</div>
+
+<footer>
+<p>© 2026 Deccan Dream Properties. All Rights Reserved.</p>
+<p style="font-size:12px; margin-top:10px;">DTCP & RERA Approved | Secure Your Dream Land Today</p>
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
